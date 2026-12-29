@@ -108,7 +108,6 @@ Esta aplicação **não substitui** a contabilidade do condomínio nem a gestão
 
 > Nada nesta lista está implementado nem tem prazo prometido. São ideias e próximos passos, muitos deles dependentes da ajuda da comunidade.
 
-- Publicação de um **APK assinado nas versões publicadas do GitHub** (a primeira versão pública ainda não está disponível para descarregar).
 - **Integração contínua** para correr os testes e verificar a compilação em cada contribuição.
 - **Mais formatos de importação** de folhas de cálculo para além do layout original do Condomínio.
 - **Redesenho do seletor de meses** e avaliação de uma fonte própria para a interface.
@@ -223,6 +222,10 @@ Clique numa imagem para a abrir em tamanho real.
 - linha de comandos com JDK 17, `JAVA_HOME` e `ANDROID_HOME` configurados.
 - O Gradle 8.9 é descarregado automaticamente pelo Gradle wrapper incluído no projeto.
 
+### Descarregar a aplicação (APK)
+
+Vai às [versões publicadas](https://github.com/morcegolas/condominio/releases), escolhe a versão mais recente e descarrega o ficheiro `.apk` (ex.: `condominio_v0.4.apk`). No telemóvel, abre o ficheiro e aceita a instalação de apps desconhecidas quando o sistema pedir. O APK é assinado com uma chave própria de release; as versões seguintes instalam por cima sem perder dados.
+
 ### Experimentar a partir do código
 
 ```bash
@@ -249,7 +252,7 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 No Windows, usa `gradlew.bat` em vez de `./gradlew`.
 
-> **APK publicado:** a primeira versão assinada será publicada nas [versões publicadas](https://github.com/morcegolas/condominio/releases) no lançamento público. Enquanto não existir, a forma de experimentar é compilar o projeto com os passos acima. O APK de desenvolvimento é maior do que uma versão final porque inclui o modelo de reconhecimento de texto e todas as arquiteturas.
+> **APK publicado:** a versão assinada está disponível nas [versões publicadas](https://github.com/morcegolas/condominio/releases). O APK de desenvolvimento é maior do que a versão final porque inclui o modelo de reconhecimento de texto e todas as arquiteturas.
 
 ### Configuração inicial
 
@@ -367,7 +370,6 @@ A aplicação usa bibliotecas de terceiros com licenças próprias (por exemplo,
 
 **A seguir ao lançamento**
 
-- Publicar o primeiro **APK assinado** nas versões publicadas do GitHub.
 - Ativar as **Discussões** e os formulários de pedidos deste repositório.
 - Adicionar **integração contínua** para correr os testes em cada contribuição.
 - Criar um conjunto de **dados de demonstração** reutilizável para novas capturas e testes.

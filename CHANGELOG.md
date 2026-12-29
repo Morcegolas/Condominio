@@ -8,6 +8,7 @@ Primeira versão preparada para publicação pública como projeto de código ab
 
 ### Adicionado
 
+- **Publicação pública**: repositório no GitHub e **APK assinado** (chave de release própria) disponível nas versões publicadas.
 - **Dois módulos no mesmo dispositivo**: pagamentos do condomínio e luz da garagem, com seletor no Início, Pagamentos e Histórico.
 - **Painel de cobertura dos 12 meses**: total pago, número de pagamentos, barra de progresso, estado de cada mês (pago, por pagar ou duplicado), meses com extras assinalados e resumo ao tocar num mês.
 - **Pagamentos por pagar**: registo de valores recebidos mas ainda não pagos, com painel próprio no Início e ação "Marcar pago" sem alterar a data original.
