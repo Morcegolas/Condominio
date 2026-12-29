@@ -1,0 +1,62 @@
+title: "[Ideia] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudares a definir o futuro do **Condomínio**!
+
+        Esta categoria é para **necessidades reais e propostas de melhoria**. Não precisas de saber programar: descreve o teu dia a dia e o que gostarias que a aplicação fizesse.
+
+        **Privacidade:** não incluas dados reais de pessoas, condomínios, frações, garagens ou pagamentos. Usa exemplos fictícios.
+
+  - type: textarea
+    id: problema
+    attributes:
+      label: Que problema real tentas resolver?
+      description: Explica como fazes hoje, o que é difícil e quem é afetado.
+      placeholder: "Exemplo: na garagem partilhada, a conta da luz chega em nome do condomínio e tenho de calcular a parte de cada vizinho."
+    validations:
+      required: true
+
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Como gostarias que a aplicação ajudasse?
+      description: Descreve o resultado que gostarias de ver, mesmo sem detalhes técnicos.
+      placeholder: "Exemplo: registar o valor total, indicar a parte de cada um e guardar o histórico dos acertos."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: perfil
+    attributes:
+      label: Qual é o teu contexto?
+      multiple: true
+      options:
+        - Condómino(a)
+        - Utilizador(a) de garagem partilhada
+        - Utilizador(a) de carregador de veículo elétrico
+        - Administrador(a) de condomínio
+        - Programador(a) ou designer
+        - Outro
+
+  - type: dropdown
+    id: contribuir
+    attributes:
+      label: Consegues ajudar a concretizar esta ideia?
+      options:
+        - Sim, sei programar e posso contribuir
+        - Sim, posso testar ou dar mais exemplos
+        - Sim, posso ajudar na documentação ou no design
+        - Não sei se consigo, mas gostava de acompanhar
+        - Não, apenas deixo a sugestão
+
+  - type: checkboxes
+    id: confirmacao
+    attributes:
+      label: Antes de publicar
+      options:
+        - label: Usei apenas dados fictícios e não incluí informação pessoal ou real.
+          required: true
+        - label: Percebo que esta ideia é uma proposta e não há garantia de prazo ou implementação.
+          required: true

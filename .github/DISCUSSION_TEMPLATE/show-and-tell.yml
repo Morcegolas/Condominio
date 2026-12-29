@@ -1,0 +1,37 @@
+title: "[A mostrar] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Mostra como usas o **Condomínio** no teu dia a dia! Pode ser uma forma de organizar os pagamentos, um truque com os extras, uma rotina de leituras da garagem ou uma sugestão para quem está a começar.
+
+        **Privacidade:** usa apenas dados fictícios. Não publiques capturas de ecrã com dados reais nem backups ou extratos verdadeiros.
+
+  - type: textarea
+    id: partilha
+    attributes:
+      label: O que estás a partilhar?
+      placeholder: "Exemplo: criei um hábito de registar a leitura da garagem no último dia de cada mês e guardar o backup..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: como
+    attributes:
+      label: Como usas a aplicação?
+      description: Conta o contexto (condomínio, garagem partilhada, carregador elétrico, etc.) e o que te ajuda mais.
+      placeholder: "Exemplo: acompanho as quotas da minha fração e a eletricidade da garagem, onde carrego o carro duas vezes por semana."
+
+  - type: textarea
+    id: conselho
+    attributes:
+      label: Que conselho dás a quem está a começar?
+      placeholder: "Exemplo: começa por definir o nome do condomínio, a fração e o número da garagem; depois faz logo um backup."
+
+  - type: checkboxes
+    id: confirmacao
+    attributes:
+      label: Antes de publicar
+      options:
+        - label: Usei apenas dados fictícios e não incluí informação pessoal ou real.
+          required: true

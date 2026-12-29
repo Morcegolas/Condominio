@@ -1,0 +1,65 @@
+name: Sugerir uma melhoria
+description: Tens uma necessidade real ou uma ideia para o Condomínio? Conta-nos como pode ajudar.
+title: "[Ideia] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudares a definir o futuro do **Condomínio**!
+
+        Não precisas de saber programar para participar. As melhores ideias nascem de problemas reais do dia a dia dos condomínios e das garagens.
+
+        **Atenção à privacidade:** não incluas dados reais de pessoas, condomínios, frações, garagens ou pagamentos. Usa exemplos fictícios.
+
+  - type: textarea
+    id: problema
+    attributes:
+      label: Que problema ou necessidade real tens?
+      description: Explica como fazes hoje e o que é difícil ou demorado.
+      placeholder: "Exemplo: na minha garagem partilhada, preciso de dividir a eletricidade entre vários vizinhos e hoje faço contas numa folha de cálculo."
+    validations:
+      required: true
+
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Como gostarias que a aplicação ajudasse?
+      description: Não precisas de uma solução técnica completa. Descreve o resultado que gostarias de ver.
+      placeholder: "Exemplo: registar o consumo de cada vizinho e ver o total a pagar por mês."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: perfil
+    attributes:
+      label: Qual é o teu papel ou contexto?
+      multiple: true
+      options:
+        - Condómino(a)
+        - Utilizador(a) de garagem partilhada ou carregador de veículo elétrico
+        - Administrador(a) de condomínio
+        - Programador(a) ou designer
+        - Outro
+
+  - type: dropdown
+    id: ajudar
+    attributes:
+      label: Consegues ajudar a concretizar esta ideia?
+      options:
+        - Sim, sei programar e posso contribuir
+        - Sim, posso testar ou dar exemplos reais (fictícios)
+        - Sim, posso ajudar na documentação ou no design
+        - Não sei se consigo, mas gostava de acompanhar
+        - Não, apenas deixo a sugestão
+
+  - type: checkboxes
+    id: confirmacao
+    attributes:
+      label: Antes de enviar
+      options:
+        - label: Usei apenas exemplos fictícios e não incluí dados pessoais ou reais.
+          required: true
+        - label: Procurei nas ideias existentes e não encontrei uma sugestão igual.
+          required: true
+        - label: Compreendo que esta sugestão é uma proposta e que a equipa pode não a conseguir implementar ou dar um prazo.
+          required: true

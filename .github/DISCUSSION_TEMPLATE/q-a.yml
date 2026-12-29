@@ -1,0 +1,38 @@
+title: "[Pergunta] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Coloca aqui as tuas dúvidas sobre a utilização ou o funcionamento do **Condomínio**. Qualquer pessoa pode responder — não é preciso ser programador!
+
+        **Privacidade:** não partilhes dados reais de pessoas, condomínios, frações, garagens ou pagamentos. Usa exemplos fictícios.
+
+  - type: textarea
+    id: pergunta
+    attributes:
+      label: Qual é a tua dúvida?
+      description: Explica o que estás a tentar fazer e onde surgiu a dúvida.
+      placeholder: "Exemplo: como posso registar um pagamento que cobre mais do que um mês?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: tentaste
+    attributes:
+      label: O que já tentaste?
+      description: Opcional, mas ajuda quem te quiser responder.
+      placeholder: "Exemplo: tentei criar um pagamento novo e escolher os meses, mas não percebi se posso mudar o mês final."
+
+  - type: input
+    id: versao
+    attributes:
+      label: Versão da aplicação e dispositivo (se for relevante)
+      placeholder: "Exemplo: 0.4, Pixel 7, Android 14"
+
+  - type: checkboxes
+    id: confirmacao
+    attributes:
+      label: Antes de publicar
+      options:
+        - label: Usei apenas dados fictícios e não incluí informação pessoal ou real.
+          required: true

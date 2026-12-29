@@ -1,0 +1,76 @@
+name: Relatar um erro
+description: Algo não funcionou como esperavas? Conta-nos o que aconteceu para o conseguirmos corrigir.
+title: "[Erro] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudares a melhorar o **Condomínio**!
+
+        **Atenção à privacidade:** não escrevas nem anexes dados reais. Usa nomes, moradas, valores, datas, matrículas e consumos fictícios, ou um ambiente de demonstração. Nunca envies backups reais, extratos, fotografias de contadores, emails ou dados de pessoas.
+
+  - type: textarea
+    id: aconteceu
+    attributes:
+      label: O que aconteceu?
+      description: Descreve o erro de forma simples. Se puderes, diz também o que estavas a tentar fazer.
+      placeholder: "Exemplo: ao importar a folha do Excel, a aplicação mostrou uma mensagem de falha e não importou os pagamentos."
+    validations:
+      required: true
+
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que esperavas que acontecesse?
+      placeholder: "Exemplo: os pagamentos deviam ter aparecido no Início e em Pagamentos."
+    validations:
+      required: true
+
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos para reproduzir
+      description: Lista os passos por ordem, como se estivesses a explicar a outra pessoa.
+      value: |
+        1. Abri a aplicação em...
+        2. Toquei em...
+        3. Escolhi...
+        4.
+    validations:
+      required: true
+
+  - type: input
+    id: versao
+    attributes:
+      label: Versão da aplicação
+      description: Vê em Definições → Sobre (por exemplo, 0.4).
+      placeholder: "0.4"
+    validations:
+      required: true
+
+  - type: input
+    id: dispositivo
+    attributes:
+      label: Telemóvel ou tablet e versão do Android
+      placeholder: "Exemplo: Samsung Galaxy A54, Android 14"
+    validations:
+      required: true
+
+  - type: textarea
+    id: anexos
+    attributes:
+      label: Capturas de ecrã ou outros elementos (opcional)
+      description: Só podes anexar imagens ou textos com dados fictícios ou sem informação pessoal. Arrasta os ficheiros para aqui.
+      placeholder: "Uma captura de ecrã com dados de demonstração ajuda muito."
+
+  - type: checkboxes
+    id: confirmacao
+    attributes:
+      label: Antes de enviar
+      options:
+        - label: Usei apenas dados fictícios e removi qualquer informação pessoal dos exemplos e anexos.
+          required: true
+        - label: Procurei primeiro nos pedidos existentes e não encontrei um erro igual.
+          required: true
+        - label: Não estou a relatar uma falha de segurança (para isso, sigo o SECURITY.md em privado).
+          required: true
